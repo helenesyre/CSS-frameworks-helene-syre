@@ -4,7 +4,7 @@
 
 This is my CSS Frameworks project, where I have used TailwindCSS to style a social media application. The project is called Thread, and it is a platform where users can share their thoughts and ideas with others. The project is built with HTML, CSS, JavaScript, and TailwindCSS.
 
-Project Link: [https://helenesyre.github.io/CSS-frameworks-helene-syre/index.html](https://helenesyre.github.io/CSS-frameworks-helene-syre/index.html)
+Project Link: [https://css-frameworks-helene-syre.vercel.app/](https://css-frameworks-helene-syre.vercel.app/)
 
 ---
 
